@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Pribadi - Hanif Faiza Wijaya</title>
+  
+  <!-- Meta SEO -->
+  <meta name="description" content="Portofolio resmi Hanif Faiza Wijaya - Biodata, Riwayat, Galeri Foto, dan Sertifikat">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#0b0f19] text-slate-200 antialiased relative selection:bg-indigo-500 selection:text-white">
+
+  <!-- Glow Background Decorations -->
+  <div class="glow-blob w-[500px] h-[500px] bg-indigo-600/20 top-0 left-1/4"></div>
+  <div class="glow-blob w-[450px] h-[450px] bg-cyan-600/15 top-[600px] right-10"></div>
+  <div class="glow-blob w-[600px] h-[600px] bg-purple-600/15 top-[1800px] left-10"></div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo / Nama -->
+      <a href="#beranda" class="flex items-center gap-2 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-cyan-500 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+          H
+        </div>
+        <div>
+          <span id="brand-name" class="font-bold text-lg tracking-tight text-white group-hover:text-indigo-400 transition-colors">
+            Hanif Faiza Wijaya
+          </span>
+          <span class="block text-[11px] text-slate-400 font-mono">Portfolio &amp; Credentials</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#beranda" class="hover:text-white transition-colors">Beranda</a>
+        <a href="#biodata" class="hover:text-white transition-colors">Biodata</a>
+        <a href="#riwayat" class="hover:text-white transition-colors">Riwayat</a>
+        <a href="#galeri" class="hover:text-white transition-colors">Galeri Foto</a>
+        <a href="#sertifikat" class="hover:text-white transition-colors">Sertifikat</a>
+        <a href="#proyek" class="hover:text-white transition-colors">Proyek</a>
+        <a href="#kontak" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold shadow-lg shadow-indigo-600/30 transition-all hover:scale-105">
+          Hubungi Saya
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle menu">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-950/95 border-b border-slate-800 px-6 py-6 space-y-4 backdrop-blur-xl">
+      <a href="#beranda" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-indigo-400">Beranda</a>
+      <a href="#biodata" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-indigo-400">Biodata &amp; Keahlian</a>
+      <a href="#riwayat" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-indigo-400">Pendidikan &amp; Pengalaman</a>
+      <a href="#galeri" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-indigo-400">Galeri Foto</a>
+      <a href="#sertifikat" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-indigo-400">Sertifikat &amp; Lisensi</a>
+      <a href="#proyek" class="mobile-nav-link block text-base font-medium text-slate-200 hover:text-indigo-400">Proyek</a>
+      <a href="#kontak" class="mobile-nav-link block text-center py-2.5 rounded-xl bg-indigo-600 text-white font-semibold">Hubungi Saya</a>
+    </div>
+  </header>
+
+  <main class="relative z-10 pt-28">
+
+    <!-- 1. HERO SECTION -->
+    <section id="beranda" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Text Column -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            <span id="hero-status">Tersedia untuk Pekerjaan / Magang</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight">
+            Halo, Saya <br>
+            <span id="hero-nama" class="text-gradient">Hanif Faiza Wijaya</span>
+          </h1>
+
+          <p id="hero-profesi" class="text-xl sm:text-2xl font-semibold text-slate-300">
+            Web Developer &amp; Tech Enthusiast
+          </p>
+
+          <p id="hero-tagline" class="text-slate-400 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
+            Membangun solusi digital yang elegan, fungsional, dan berorientasi pada pengalaman pengguna.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
+            <a href="#kontak" class="px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold flex items-center gap-2 shadow-lg shadow-indigo-600/30 transition-all hover:-translate-y-0.5">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Hubungi Saya
+            </a>
+            <a href="#sertifikat" class="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold flex items-center gap-2 transition-all hover:-translate-y-0.5">
+              <i data-lucide="award" class="w-4 h-4"></i>
+              Lihat Sertifikat
+            </a>
+            <a id="hero-cv-btn" href="#" target="_blank" class="px-5 py-3.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-300 border border-slate-800 font-semibold flex items-center gap-2 transition-all">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              Unduh CV
+            </a>
+          </div>
+
+          <!-- Quick Stats / Highlights -->
+          <div class="grid grid-cols-3 gap-4 pt-8 border-t border-slate-800/80 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white">4+</div>
+              <div class="text-xs text-slate-400 mt-0.5">Sertifikat Terverifikasi</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white">3+</div>
+              <div class="text-xs text-slate-400 mt-0.5">Proyek Unggulan</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white">100%</div>
+              <div class="text-xs text-slate-400 mt-0.5">Dedikasi &amp; Komitmen</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo Column -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-72 sm:w-80 md:w-96 aspect-square group">
+            <!-- Halo border glow -->
+            <div class="absolute -inset-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-500 rounded-3xl blur-xl opacity-60 group-hover:opacity-80 transition-opacity"></div>
+            
+            <!-- Photo Card -->
+            <div class="relative w-full h-full rounded-2xl overflow-hidden bg-slate-900 border-2 border-slate-700/80 shadow-2xl p-2.5 flex items-center justify-center">
+              <img id="hero-foto" 
+                   src="assets/foto/profile.svg" 
+                   alt="Hanif Faiza Wijaya" 
+                   class="w-full h-full object-cover rounded-xl transition-transform duration-500 group-hover:scale-[1.02]"
+                   onerror="this.src='assets/foto/profile.svg'">
+              
+              <!-- Floating Badge -->
+              <div class="absolute bottom-5 left-5 right-5 p-3 rounded-xl bg-slate-950/80 backdrop-blur-md border border-white/10 flex items-center justify-between">
+                <div>
+                  <p class="text-xs font-semibold text-white">Hanif Faiza Wijaya</p>
+                  <p class="text-[11px] text-slate-400">Siap Berkontribusi</p>
+                </div>
+                <div class="w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-400 flex items-center justify-center">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BIODATA & TENTANG SAYA -->
+    <section id="biodata" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800/80">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Profil &amp; Informasi</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Biodata Lengkap</h2>
+        <div class="w-16 h-1 bg-indigo-500 mx-auto mt-3 rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Ringkasan & Detail Biodata -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="p-6 sm:p-8 rounded-2xl glass-panel">
+            <h3 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
+              <i data-lucide="user-check" class="w-5 h-5 text-indigo-400"></i>
+              Tentang Saya
+            </h3>
+            <p id="bio-ringkasan" class="text-slate-300 leading-relaxed text-sm sm:text-base">
+              Halo! Saya Hanif Faiza Wijaya, seorang pengembang dan pegiat teknologi yang memiliki ketertarikan mendalam dalam pengembangan web, sistem informasi, dan kecerdasan buatan.
+            </p>
+          </div>
+
+          <!-- Grid Biodata -->
+          <div id="bio-detail-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Diisi secara dinamis oleh JavaScript -->
+          </div>
+        </div>
+
+        <!-- Keahlian / Skills -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800">
+            <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+              <i data-lucide="cpu" class="w-5 h-5 text-indigo-400"></i>
+              Keahlian &amp; Penguasaan Teknologi
+            </h3>
+            <div id="bio-skills-container" class="space-y-4">
+              <!-- Diisi secara dinamis oleh JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. RIWAYAT PENDIDIKAN & PENGALAMAN -->
+    <section id="riwayat" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800/80">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Jejak Langkah</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Pendidikan &amp; Pengalaman</h2>
+        <div class="w-16 h-1 bg-indigo-500 mx-auto mt-3 rounded-full"></div>
+      </div>
+
+      <div class="max-w-3xl mx-auto">
+        <div id="riwayat-container">
+          <!-- Timeline diisi oleh script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GALERI FOTO KEGIATAN & PRIBADI -->
+    <section id="galeri" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800/80">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Dokumentasi</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Galeri Foto &amp; Aktivitas</h2>
+          <p class="text-slate-400 text-sm mt-1 max-w-xl">
+            Kumpulan momen kegiatan, kolaborasi, seminar, serta dokumentasi karya dan proses kerja.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="galeri-filters" class="flex flex-wrap gap-2">
+          <!-- Diisi oleh script.js -->
+        </div>
+      </div>
+
+      <!-- Grid Foto -->
+      <div id="galeri-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Diisi oleh script.js -->
+      </div>
+
+      <div class="mt-8 text-center">
+        <p class="text-xs text-slate-500">
+          💡 Klik pada foto untuk melihat ukuran penuh dan keterangan kegiatan.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. SERTIFIKAT & LISENSI -->
+    <section id="sertifikat" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800/80">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Validasi Kemampuan</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Sertifikat &amp; Lisensi</h2>
+          <p class="text-slate-400 text-sm mt-1 max-w-xl">
+            Sertifikasi kursus, ujian kompetensi resmi, dan pelatihan profesional yang telah diselesaikan.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="sertifikat-filters" class="flex flex-wrap gap-2">
+          <!-- Diisi oleh script.js -->
+        </div>
+      </div>
+
+      <!-- Grid Sertifikat -->
+      <div id="sertifikat-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Diisi oleh script.js -->
+      </div>
+    </section>
+
+    <!-- 6. PROYEK UNGGULAN -->
+    <section id="proyek" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800/80">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Karya Digital</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Proyek Unggulan</h2>
+        <div class="w-16 h-1 bg-indigo-500 mx-auto mt-3 rounded-full"></div>
+      </div>
+
+      <div id="proyek-container" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Diisi oleh script.js -->
+      </div>
+    </section>
+
+    <!-- 7. KONTAK LANGSUNG -->
+    <section id="kontak" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800/80">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Mari Terhubung</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Kontak &amp; Kolaborasi</h2>
+        <div class="w-16 h-1 bg-indigo-500 mx-auto mt-3 rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Info Kontak -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="p-6 sm:p-8 rounded-2xl glass-panel space-y-6">
+            <h3 class="text-xl font-bold text-white">Informasi Kontak</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Tertarik bekerja sama atau ingin berdiskusi seputar peluang pekerjaan dan proyek? Silakan hubungi saya melalui jalur berikut:
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-slate-400 block">Email Langsung</span>
+                  <a id="kontak-email" href="mailto:hanif.wijaya@example.com" class="text-sm font-semibold text-white hover:text-indigo-400 transition-colors">
+                    hanif.wijaya@example.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-slate-400 block">Telepon / WhatsApp</span>
+                  <span id="kontak-phone" class="text-sm font-semibold text-white">+62 812-3456-7890</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-slate-400 block">Lokasi</span>
+                  <span id="kontak-lokasi" class="text-sm font-semibold text-white">Indonesia</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- WhatsApp Direct Button -->
+            <div class="pt-4 border-t border-slate-800">
+              <a id="kontak-wa-btn" href="https://wa.me/6281234567890" target="_blank" 
+                 class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20 transition-all hover:-translate-y-0.5">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                Chat via WhatsApp
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="pt-4 border-t border-slate-800">
+              <span class="text-xs text-slate-400 block mb-3">Media Sosial &amp; Jaringan:</span>
+              <div id="kontak-sosial-links" class="flex items-center gap-3">
+                <!-- Diisi oleh script.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Pesan Cepat -->
+        <div class="lg:col-span-7">
+          <div class="p-6 sm:p-8 rounded-2xl glass-panel">
+            <h3 class="text-xl font-bold text-white mb-2">Kirim Pesan</h3>
+            <p class="text-sm text-slate-400 mb-6">Pesan ini akan otomatis menyiapkan format chat WhatsApp langsung ke saya.</p>
+
+            <form id="contact-form" class="space-y-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Nama Anda</label>
+                <input type="text" name="nama" required placeholder="Masukkan nama Anda"
+                       class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 text-sm">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Email Anda</label>
+                <input type="email" name="email" required placeholder="nama@email.com"
+                       class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 text-sm">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Pesan / Keperluan</label>
+                <textarea name="pesan" rows="4" required placeholder="Tuliskan pesan atau tawaran kolaborasi Anda di sini..."
+                          class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 text-sm resize-none"></textarea>
+              </div>
+
+              <button type="submit" 
+                      class="w-full py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/30 transition-all hover:scale-[1.01]">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                Kirim Pesan Sekarang
+              </button>
+
+              <div id="contact-toast" class="hidden p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs text-center font-medium">
+                Membuka tautan chat WhatsApp... Terima kasih atas pesan Anda!
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800/80 bg-slate-950/70 py-10 mt-20 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left text-xs text-slate-500">
+      <p>&copy; 2026 Hanif Faiza Wijaya. Seluruh hak cipta dilindungi.</p>
+      <div class="flex items-center gap-4">
+        <a href="#beranda" class="hover:text-slate-300 transition-colors">Kembali ke Atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL (POPUP ZOOM FOTO & SERTIFIKAT) -->
+  <div id="image-modal" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md p-4 md:p-8 flex items-center justify-center">
+    <div class="relative max-w-4xl w-full bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl modal-enter flex flex-col max-h-[90vh]">
+      <!-- Close Button -->
+      <button id="modal-close-btn" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-slate-950/80 text-white border border-slate-700 flex items-center justify-center hover:bg-rose-600 transition-colors" aria-label="Tutup">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Modal Image Container -->
+      <div class="w-full flex-1 min-h-[250px] max-h-[65vh] bg-slate-950 flex items-center justify-center p-2 overflow-hidden">
+        <img id="modal-img" src="" alt="Pratinjau" class="max-h-[60vh] max-w-full object-contain rounded-lg">
+      </div>
+
+      <!-- Modal Info Caption -->
+      <div class="p-6 bg-slate-900 border-t border-slate-800">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+          <h3 id="modal-title" class="text-lg font-bold text-white"></h3>
+          <span id="modal-meta" class="text-xs text-indigo-400 font-medium"></span>
+        </div>
+        <p id="modal-desc" class="text-sm text-slate-300 mt-1"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
