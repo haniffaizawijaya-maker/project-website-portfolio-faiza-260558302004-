@@ -41,6 +41,9 @@ function renderHeroAndProfile() {
   }
   if (heroCvBtn && p.cvLink) {
     heroCvBtn.href = p.cvLink;
+    if (p.cvLink !== "#") {
+      heroCvBtn.target = "_blank";
+    }
   }
   if (brandName) brandName.textContent = p.namaLengkap.split(" ").slice(0, 2).join(" ");
 }
@@ -92,7 +95,7 @@ function renderRiwayat() {
   const container = document.getElementById("riwayat-container");
   if (!container) return;
 
-  container.innerHTML = portfolioData.riwayat.map((item, idx) => {
+  container.innerHTML = portfolioData.riwayat.map(item => {
     const isPendidikan = item.tipe === "pendidikan";
     const badgeColor = isPendidikan ? "bg-emerald-500/10 text-emerald-400 border-emerald-500/20" : "bg-indigo-500/10 text-indigo-400 border-indigo-500/20";
     const iconName = isPendidikan ? "graduation-cap" : "briefcase";
@@ -151,7 +154,7 @@ function renderGaleri() {
 
   container.innerHTML = items.map(foto => `
     <div class="group relative rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 card-hover cursor-pointer"
-         onclick="openModalLightbox('${foto.gambar}', '${foto.judul}', '${foto.deskripsi}', '${foto.kategori} • ${foto.tanggal}')">
+         onclick="openGaleriModal(${foto.id})">
       <div class="aspect-[4/3] w-full overflow-hidden bg-slate-950 flex items-center justify-center">
         <img src="${foto.gambar}" alt="${foto.judul}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
              onerror="this.src='assets/foto/foto-1.svg'">
@@ -176,6 +179,12 @@ function renderGaleri() {
 window.setFilterGaleri = function(kat) {
   galeriFilterAktif = kat;
   renderGaleri();
+};
+
+window.openGaleriModal = function(id) {
+  const foto = portfolioData.fotoGaleri.find(f => f.id === id);
+  if (!foto) return;
+  openModalLightbox(foto.gambar, foto.judul, foto.deskripsi, `${foto.kategori} • ${foto.tanggal}`);
 };
 
 /* 5. SERTIFIKAT */
@@ -208,7 +217,7 @@ function renderSertifikat() {
   container.innerHTML = items.map(cert => `
     <div class="group rounded-2xl overflow-hidden bg-slate-900/80 border border-slate-800 card-hover flex flex-col">
       <div class="aspect-[16/11] relative overflow-hidden bg-slate-950 cursor-pointer"
-           onclick="openModalLightbox('${cert.gambar}', '${cert.judul}', '${cert.deskripsi}', 'Penerbit: ${cert.penerbit} | ${cert.tanggal}')">
+           onclick="openSertifikatModal(${cert.id})">
         <img src="${cert.gambar}" alt="${cert.judul}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
              onerror="this.src='assets/sertifikat/sertifikat-1.svg'">
         <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
@@ -231,7 +240,7 @@ function renderSertifikat() {
         </div>
         <div class="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
           <span class="font-mono text-[11px] truncate max-w-[200px]" title="ID Kredensial">ID: ${cert.credentialId || 'Verified'}</span>
-          <button onclick="openModalLightbox('${cert.gambar}', '${cert.judul}', '${cert.deskripsi}', 'Penerbit: ${cert.penerbit}')" 
+          <button onclick="openSertifikatModal(${cert.id})" 
                   class="text-indigo-400 hover:text-indigo-300 font-medium inline-flex items-center gap-1">
             Detail <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
           </button>
@@ -248,6 +257,12 @@ window.setFilterSertifikat = function(kat) {
   renderSertifikat();
 };
 
+window.openSertifikatModal = function(id) {
+  const cert = portfolioData.sertifikat.find(s => s.id === id);
+  if (!cert) return;
+  openModalLightbox(cert.gambar, cert.judul, cert.deskripsi, `Penerbit: ${cert.penerbit} | ${cert.tanggal}`);
+};
+
 /* 6. PROYEK */
 function renderProyek() {
   const container = document.getElementById("proyek-container");
@@ -260,12 +275,12 @@ function renderProyek() {
           <span class="px-2.5 py-0.5 rounded text-xs font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">${proj.kategori}</span>
           <div class="flex items-center gap-2">
             ${proj.repoLink ? `
-              <a href="${proj.repoLink}" target="_blank" class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-slate-700 transition-colors" title="Source Code">
+              <a href="${proj.repoLink}" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-slate-700 transition-colors" title="Source Code">
                 <i data-lucide="github" class="w-4 h-4"></i>
               </a>
             ` : ''}
             ${proj.demoLink && proj.demoLink !== '#' ? `
-              <a href="${proj.demoLink}" target="_blank" class="w-8 h-8 rounded-lg bg-indigo-600/20 text-indigo-400 flex items-center justify-center hover:bg-indigo-600 hover:text-white transition-colors" title="Live Preview">
+              <a href="${proj.demoLink}" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-indigo-600/20 text-indigo-400 flex items-center justify-center hover:bg-indigo-600 hover:text-white transition-colors" title="Live Preview">
                 <i data-lucide="external-link" class="w-4 h-4"></i>
               </a>
             ` : ''}
@@ -286,7 +301,6 @@ function renderProyek() {
 /* 7. KONTAK */
 function renderKontak() {
   const k = portfolioData.kontak;
-  const p = portfolioData.profile;
 
   const phoneEl = document.getElementById("kontak-phone");
   const emailEl = document.getElementById("kontak-email");

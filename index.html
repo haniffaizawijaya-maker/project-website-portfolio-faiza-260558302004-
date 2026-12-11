@@ -36,12 +36,14 @@
     }
   </script>
 </head>
-<body class="bg-[#0b0f19] text-slate-200 antialiased relative selection:bg-indigo-500 selection:text-white">
+<body class="bg-[#0b0f19] text-slate-200 antialiased relative overflow-x-hidden selection:bg-indigo-500 selection:text-white">
 
   <!-- Glow Background Decorations -->
-  <div class="glow-blob w-[500px] h-[500px] bg-indigo-600/20 top-0 left-1/4"></div>
-  <div class="glow-blob w-[450px] h-[450px] bg-cyan-600/15 top-[600px] right-10"></div>
-  <div class="glow-blob w-[600px] h-[600px] bg-purple-600/15 top-[1800px] left-10"></div>
+  <div class="fixed inset-0 overflow-hidden pointer-events-none z-0" aria-hidden="true">
+    <div class="glow-blob w-[500px] h-[500px] bg-indigo-600/20 top-0 left-1/4"></div>
+    <div class="glow-blob w-[450px] h-[450px] bg-cyan-600/15 top-[600px] right-10"></div>
+    <div class="glow-blob w-[600px] h-[600px] bg-purple-600/15 bottom-0 left-10"></div>
+  </div>
 
   <!-- NAVIGATION BAR -->
   <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
@@ -124,7 +126,7 @@
               <i data-lucide="award" class="w-4 h-4"></i>
               Lihat Sertifikat
             </a>
-            <a id="hero-cv-btn" href="#" target="_blank" class="px-5 py-3.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-300 border border-slate-800 font-semibold flex items-center gap-2 transition-all">
+            <a id="hero-cv-btn" href="#" rel="noopener noreferrer" class="px-5 py-3.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-300 border border-slate-800 font-semibold flex items-center gap-2 transition-all">
               <i data-lucide="download" class="w-4 h-4"></i>
               Unduh CV
             </a>
@@ -352,7 +354,7 @@
 
             <!-- WhatsApp Direct Button -->
             <div class="pt-4 border-t border-slate-800">
-              <a id="kontak-wa-btn" href="https://wa.me/6281234567890" target="_blank" 
+              <a id="kontak-wa-btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" 
                  class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20 transition-all hover:-translate-y-0.5">
                 <i data-lucide="message-circle" class="w-5 h-5"></i>
                 Chat via WhatsApp
@@ -422,7 +424,7 @@
   </footer>
 
   <!-- LIGHTBOX MODAL (POPUP ZOOM FOTO & SERTIFIKAT) -->
-  <div id="image-modal" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md p-4 md:p-8 flex items-center justify-center">
+  <div id="image-modal" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md p-4 md:p-8 items-center justify-center">
     <div class="relative max-w-4xl w-full bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl modal-enter flex flex-col max-h-[90vh]">
       <!-- Close Button -->
       <button id="modal-close-btn" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-slate-950/80 text-white border border-slate-700 flex items-center justify-center hover:bg-rose-600 transition-colors" aria-label="Tutup">
@@ -431,7 +433,7 @@
 
       <!-- Modal Image Container -->
       <div class="w-full flex-1 min-h-[250px] max-h-[65vh] bg-slate-950 flex items-center justify-center p-2 overflow-hidden">
-        <img id="modal-img" src="" alt="Pratinjau" class="max-h-[60vh] max-w-full object-contain rounded-lg">
+        <img id="modal-img" src="assets/foto/profile.svg" alt="Pratinjau" class="max-h-[60vh] max-w-full object-contain rounded-lg">
       </div>
 
       <!-- Modal Info Caption -->
